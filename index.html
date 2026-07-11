@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Coffee Shop</title>
+    <meta
+      name="description"
+      content="A cozy coffee shop landing page with fresh brews and warm vibes."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a class="brand" href="#">Simple Coffee</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content container">
+        <div>
+          <p class="eyebrow">Freshly brewed • Cozy corner</p>
+          <h1>Wake up to your favorite cup of comfort.</h1>
+          <p class="hero-text">
+            Discover handcrafted espresso drinks, hearty pastries, and a calm space
+            made for your morning ritual.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#menu">Explore Menu</a>
+            <a class="btn btn-accent" href="#contact">Order Now</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Coffee shop highlights">
+          <h2>Today’s Specials</h2>
+          <p id="special-message" class="special-message">Fresh pick of the day</p>
+          <ul id="special-list">
+            <li>Honey Cinnamon Latte</li>
+            <li>Golden Oat Muffin</li>
+            <li>House Cold Brew</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="section container about">
+        <div>
+          <p class="eyebrow">Our story</p>
+          <h2>Small shop, big flavor.</h2>
+          <p>
+            Since day one, Simple Coffee has focused on serving rich coffee with
+            friendly service and a relaxed atmosphere that feels like home.
+          </p>
+        </div>
+        <div class="about-box">
+          <h3>Open daily</h3>
+          <p>7:00 AM – 7:00 PM</p>
+          <p>123 Brew Street</p>
+        </div>
+      </section>
+
+      <section id="menu" class="section menu-section">
+        <div class="container">
+          <p class="eyebrow">Signature drinks</p>
+          <h2>Made with care, served with smile.</h2>
+          <div class="menu-grid">
+            <article class="menu-card">
+              <h3>Classic Espresso</h3>
+              <p>Bold, smooth, and perfectly balanced.</p>
+            </article>
+            <article class="menu-card">
+              <h3>Vanilla Latte</h3>
+              <p>Silky milk and rich espresso with a sweet finish.</p>
+            </article>
+            <article class="menu-card">
+              <h3>Iced Sunrise</h3>
+              <p>Bright citrus notes with a chilled coffee twist.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section container contact">
+        <div>
+          <p class="eyebrow">Visit us</p>
+          <h2>Stop by for a warm cup and a good moment.</h2>
+        </div>
+        <a class="btn btn-dark" href="mailto:hello@simplecoffee.com">Book a Visit</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© 2026 Simple Coffee Shop</p>
+        <p>hello@simplecoffee.com • (555) 123-4567</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
